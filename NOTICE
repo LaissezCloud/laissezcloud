@@ -1,0 +1,68 @@
+Third-party material in and around this artifact
+=================================================
+
+This file lists code, data and images from other parties that this repository
+contains, or that building it downloads. The authors' own code
+is released under the MIT licence (LICENSE). LICENSE does not cover the items listed
+here: they keep their own licences.
+
+Where we write "not established", we could not determine the licence from the
+repository, the downloaded files or the image metadata. Check it yourself before
+redistributing that item.
+
+1. Code contained in this repository
+------------------------------------
+
+apps/lfc-scheduler/pkg/matchingo/
+    Modified copy of Matchingo (https://github.com/gonevo/matchingo).
+    MIT License, Copyright (c) 2023-present Vano Devium.
+    The full licence text is in apps/lfc-scheduler/pkg/matchingo/LICENSE.md.
+
+
+2. Go modules downloaded and compiled when the system is built
+--------------------------------------------------------------
+
+These modules are not in the repository. The Go toolchain downloads them while
+the system is built. We read each licence from the LICENSE file of the exact
+version that the go.mod files of this repository require.
+
+    module                                              version                              licence
+    github.com/cenkalti/backoff/v5                      v5.0.3                               MIT
+    github.com/felixge/httpsnoop                        v1.0.4                               MIT
+    github.com/gammazero/deque                          v0.2.1                               MIT
+    github.com/go-logr/logr                             v1.4.3                               Apache-2.0
+    github.com/go-logr/stdr                             v1.2.2                               Apache-2.0
+    github.com/gonevo/matchingo                         v0.0.0-20230811141428-7aa642f0ffc8   MIT (see section 1)
+    github.com/google/uuid                              v1.6.0                               BSD-3-Clause
+    github.com/gorilla/mux                              v1.8.1                               BSD-3-Clause
+    github.com/grpc-ecosystem/grpc-gateway/v2           v2.27.2                              BSD-3-Clause
+    github.com/hashicorp/go-set                         v0.1.13                              MPL-2.0
+    github.com/nikolaydubina/fpdecimal                  v0.16.0                              MIT
+    go.opentelemetry.io/auto/sdk                        v1.1.0                               Apache-2.0
+    go.opentelemetry.io/contrib/.../otelhttp            v0.63.0                              Apache-2.0
+    go.opentelemetry.io/otel (and its sdk, metric,
+      trace and otlp exporter modules)                  v1.38.0                              Apache-2.0
+    go.opentelemetry.io/proto/otlp                      v1.7.1                               Apache-2.0
+    golang.org/x/net                                    v0.43.0                              BSD-3-Clause
+    golang.org/x/sys                                    v0.35.0                              BSD-3-Clause
+    golang.org/x/text                                   v0.28.0                              BSD-3-Clause
+    google.golang.org/genproto/googleapis/{api,rpc}     v0.0.0-20250825161204-c5933d9347a5   Apache-2.0
+    google.golang.org/grpc                              v1.75.0                              Apache-2.0
+    google.golang.org/protobuf                          v1.36.8                              BSD-3-Clause
+
+The upstream gonevo/matchingo module at the pinned version carries the same MIT
+licence (LICENSE.md, Copyright (c) 2023-present Vano Devium) as the in-tree copy.
+
+
+3. Container images pulled when the market's image is built
+-----------------------------------------------------------
+
+These images are not in the repository. They are pulled by digest from Docker Hub. Each image contains many packages with their own
+licences. The licence below is the one the image declares in its metadata, where it
+declares one.
+
+    image                                               licence
+    golang:1.25 (build stage only)                      not established
+    alpine:3.24                                         not established
+
+The data used by the experiments are listed in the NOTICE of https://github.com/LaissezCloud/lfc-nsdi27-artifact.
